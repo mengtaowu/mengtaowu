@@ -1,42 +1,80 @@
+<div align="center">
+
 # Mengtao Wu (吴孟桃)
 
 **Associate Research Fellow (副研究员)**  
 Department of Civil Engineering and MOE Key Laboratory of Deep Earth Science and Engineering, Sichuan University, Chengdu 610065, China  
 四川大学土木工程系及深地科学与工程教育部重点实验室
 
-- **Academic Homepage**: [https://mengtaowu.com](https://mengtaowu.com)
-- **Email**: [mtwu@scu.edu.cn](mailto:mtwu@scu.edu.cn)
-- **Google Scholar**: [Citations Profile](https://scholar.google.com/citations?user=qBL9R0gAAAAJ&hl=en) · **ORCID**: [0000-0002-1321-8629](https://orcid.org/0000-0002-1321-8629) · **Scopus**: [57196023038](https://www.scopus.com/authid/detail.uri?authorId=57196023038)
+**[Academic Homepage (`mengtaowu.com`)](https://mengtaowu.com)** · **[Interactive Tools (`9-in-1`)](https://mengtaowu.com/resources.html)** · **[Google Scholar](https://scholar.google.com/citations?user=qBL9R0gAAAAJ&hl=en)** · **[ORCID (`0000-0002-1321-8629`)](https://orcid.org/0000-0002-1321-8629)** · **[Email (`mtwu@scu.edu.cn`)](mailto:mtwu@scu.edu.cn)**
+
+</div>
 
 ---
 
-### Research Focus | 核心研究方向
+### Research Overview | 研究方向与动态演示
 
-Our research centers on **ground-motion simulation, seismic site effects, and soil–structure interaction (SSI)** toward **intelligent disaster prevention and mitigation and the seismic resilience of infrastructure** (`面向智能防灾减灾和基础设施抗震的地震动模拟、场地地震效应与土–结构相互作用`):
+Our research integrates **physics-based elastodynamic wave propagation, complex geotechnical site effects, and dynamic soil–structure interaction (SSI)** with **physics-guided machine learning** toward intelligent disaster mitigation and resilient infrastructure (`面向智能防灾减灾和基础设施抗震的地震动模拟、场地地震效应与土–结构相互作用`).
 
-1. **Theme I — Multiscale Wave Mechanics and Ground Motion (`跨尺度波动理论与地震动场`)**  
-   Broadband physics-based source–path–site wavefield simulation (hybrid FK–SEM/FEM/IBEM), dynamic fault-zone hydromechanics, and physics-guided generative AI (diffusion inpainting & neural operators) for regional ground-motion fields.
-2. **Theme II — Complex Geo-Environments and Seismic Hazards (`复杂地质环境与岩土地震灾害`)**  
-   3D wave scattering and nonlinear amplification in alpine canyons, sedimentary basins, and Biot fluid-saturated porous media; liquefaction hazard evaluation and geotechnical seismic isolation (GSI).
-3. **Theme III — Onshore, Underground and Offshore Infrastructure (`陆地、地下与海洋基础设施抗震`)**  
-   3D site–city interaction (SCI) of urban building clusters, liquefiable underground metro networks, mountainous & offshore wind-turbine dynamic SSI, and periodic wave barriers.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./theme1-finite-fault-wavefield.gif" alt="Theme I: Broadband Finite-Fault Wavefield Propagation" width="100%" />
+      <p align="center"><b>Theme I — Multiscale Wave Mechanics &amp; Ground Motion</b><br/><sub>3D finite-fault rupture, topographic/basin wave scattering &amp; physics-guided generative AI (FK–SEM/IBEM &amp; diffusion operators)</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./theme2-canyon-liquefaction.gif" alt="Theme II: Canyon Scattering and Pore-Pressure Liquefaction" width="100%" />
+      <p align="center"><b>Theme II — Complex Geo-Environments &amp; Seismic Hazards</b><br/><sub>Alpine canyon &amp; basin amplification, Biot fluid-saturated cyclic liquefaction (<i>r<sub>u</sub></i> &rarr; 1), and rubber–sand geotechnical isolation</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./theme3-seismic-isolation-ssi.gif" alt="Theme III: Seismic Isolation & Soil-Structure Interaction" width="100%" />
+      <p align="center"><b>Theme III-A — Resilient Structures &amp; Periodic Wave Barriers</b><br/><sub>Base-isolated superstructures, liquefiable underground metro networks, and periodic pile Bragg-bandgap metamaterials</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./seismic-spectra-ssi-demo.gif" alt="Multi-Code Spectra, 1D SH Site Response & Offshore Wind Turbine SSI" width="100%" />
+      <p align="center"><b>Theme III-B — Offshore Wind-Turbine SSI &amp; Engineering Spectra</b><br/><sub>Seawater–saturated seabed–monopile turbine dynamic SSI, 1D viscoelastic site transfer &amp; multi-code design spectra</sub></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>View High-Resolution Research Mechanism &amp; Multi-Scale Synthesis Figures (展开查看三大方向机理总览图)</b></summary>
+<br/>
+<p align="center">
+  <img src="./fig-theme1-source-to-basin.png" alt="Theme I Synthesis" width="96%" /><br/>
+  <sub><b>Fig. 1.</b> Theme I: Source-to-site 3D finite-fault rupture kinematics, fault-zone Biot–Darcy pore-pressure evolution, and basin wavefield synthesis.</sub>
+</p>
+<p align="center">
+  <img src="./fig-theme2-canyon-liquefaction.png" alt="Theme II Synthesis" width="96%" /><br/>
+  <sub><b>Fig. 2.</b> Theme II: 3D basin–hill coupling, effective-stress cyclic mobility paths, and canyon-to-sand-layer liquefaction dynamics.</sub>
+</p>
+<p align="center">
+  <img src="./fig-theme3-infrastructure-ssi.png" alt="Theme III Synthesis" width="96%" /><br/>
+  <sub><b>Fig. 3.</b> Theme III: Base-isolation pounding/rupture mechanics, underground metro station oblique-wave drift, and offshore monopile wind-turbine seabed amplification.</sub>
+</p>
+</details>
 
 ---
 
-### Open-Source Toolkits & Resources | 开源工具与学术资源
+### Open-Source Toolkits & Resources | 开源工具与学术导航
 
-- **[`seismic-design-spectra`](https://github.com/mengtaowu/seismic-design-spectra)** — Lightweight Python & JavaScript toolkit for earthquake engineering & elastodynamics: exact Nigam–Jennings (1969) response spectra, multi-code design spectra (**GB 50011**, **ASCE 7-22**, **Eurocode 8**), 1D viscoelastic layered site transfer matrix & $V_{S30}$ / GB site classification, analytical Ricker wavelets with $-2\rho c v$ boundary tractions, wind-turbine tower–RNA–SSI eigenfrequency solver (DNV-ST-0126 1P/3P check), and exact Rayleigh-wave dispersion & artificial boundary parameters.
-- **[`awesome-earthquake-engineering-ssi`](https://github.com/mengtaowu/awesome-earthquake-engineering-ssi)** — Curated bilingual (`EN / 中文`) index of strong-motion waveform databases, 3D wavefield & source-inversion codes, site-response & soil–structure interaction (SSI) frameworks, wind-turbine multi-physics reference models, and physics-guided AI toolkits for seismic hazard mitigation.
-- **[Interactive Web Suite (`mengtaowu.com/resources.html`)](https://mengtaowu.com/resources.html)** — Zero-install browser-based 9-in-1 interactive calculators for ground-motion signal processing, design response spectra, 1D site transfer functions, focal mechanisms, and wind-turbine SSI modal analysis.
+| Repository / Platform | Scope & Highlights | Links |
+| :--- | :--- | :--- |
+| **[`seismic-design-spectra`](https://github.com/mengtaowu/seismic-design-spectra)** | Pure-Python elastodynamics & earthquake engineering kernel: exact **Nigam–Jennings (1969)** SDOF spectra, **GB 50011 / ASCE 7-22 / Eurocode 8** design spectra, 1D viscoelastic **Thomson–Haskell** SH-wave site transfer ($V_{S30}$ & GB site class), **Ricker** $-2\rho c v$ boundary tractions, and **wind-turbine SSI** eigensolver (`DNV 1P/3P`). | [GitHub Repo](https://github.com/mengtaowu/seismic-design-spectra) · [Web App](https://mengtaowu.com/resources.html) |
+| **[`awesome-earthquake-engineering-ssi`](https://github.com/mengtaowu/awesome-earthquake-engineering-ssi)** | Curated bilingual (`EN / 中文`) roadmap of strong-motion waveform centers, 3D wavefield solvers (`SPECFEM3D`, `CPS`, `SW4`, `SeisSol`), site-response & SSI platforms (`OpenSees`, `DEEPSOIL`), NREL/IEA wind-turbine benchmarks, and physics-guided AI frameworks. | [GitHub Repo](https://github.com/mengtaowu/awesome-earthquake-engineering-ssi) |
+| **[`mengtaowu.com/resources.html`](https://mengtaowu.com/resources.html)** | Zero-install browser-based **9-in-1 Interactive Research & Teaching Suite** (waveform baseline/Butterworth filtering, Husid Arias duration, multi-code spectra, 1D site response, focal beachball & wind-turbine Campbell diagram). | [Launch Suite](https://mengtaowu.com/resources.html) |
 
 ---
 
-### Selected Representative Works | 部分代表性论著
+### Selected Representative Publications | 部分代表性论著
 
-- Wu, M., Lu, Y., Tang, Y., Dai, K., Ba, Z., Wang, B., & Li, T. (2026). Dynamic SSI of monopile-supported offshore wind turbines on fluid-saturated seabeds under obliquely incident seismic waves. *Ocean Engineering*, 373, 129520.
-- Ba, Z., Yu, F., **Wu, M.\***, Kuo, C., Liang, J., & Pei, Y. (2026). Efficient semi-analytical 3D seismic response of urban building clusters accounting for site–city interaction. *Earthquake Engineering & Structural Dynamics*, 55(9), 1968–1986.
-- Ba, Z., Han, S., Li, D., **Wu, M.\***, & Yang, J. (2026). Full-process seismic damage evaluation of urban underground rail transit networks in liquefiable sites. *Computers and Geotechnics*, 199, 108337.
-- Wu, M., Liu, F., & Yang, J. (2023). Undrained cyclic and monotonic behavior of geosynthetic-reinforced rubber–sand mixtures. *Acta Geotechnica*, 18(9), 4835–4846.
-- Wu, M., Ba, Z., & Liang, J. (2022). A workflow multiscale method for 3D broadband ground-motion simulations coupling source, path, and complex site effects. *Earthquake Engineering & Structural Dynamics*, 51(12), 2925–2955. *(Wiley Top Cited Article & ESI Highly Cited Paper)*
+1. **Wu, M.**, Lu, Y., Tang, Y., Dai, K., Ba, Z., Wang, B., & Li, T. (2026). Dynamic soil–structure interaction of monopile-supported offshore wind turbines on fluid-saturated seabeds under obliquely incident seismic waves. *Ocean Engineering*, **373**, 129520.
+2. Ba, Z., Yu, F., **Wu, M.\***, Kuo, C., Liang, J., & Pei, Y. (2026). Efficient semi-analytical 3D seismic response of urban building clusters accounting for site–city interaction. *Earthquake Engineering & Structural Dynamics*, **55**(9), 1968–1986.
+3. Ba, Z., Han, S., Li, D., **Wu, M.\***, & Yang, J. (2026). Full-process seismic damage evaluation of urban underground rail transit networks in liquefiable sites. *Computers and Geotechnics*, **199**, 108337.
+4. **Wu, M.**, Wang, B., Ba, Z., Dai, K., & Liang, J. (2024). Propagation attenuation of elastic waves in multi-row infinitely periodic pile barriers: A closed-form analytical solution. *Engineering Structures*, **315**, 118480. *(ESI Highly Cited Paper)*
+5. **Wu, M.**, Liu, F., & Yang, J. (2023). Undrained cyclic and monotonic behavior of geosynthetic-reinforced rubber–sand mixtures. *Acta Geotechnica*, **18**(9), 4835–4846.
+6. **Wu, M.**, Ba, Z., & Liang, J. (2022). A workflow multiscale method for 3D broadband ground-motion simulations coupling source, path, and complex site effects. *Earthquake Engineering & Structural Dynamics*, **51**(12), 2925–2955. *(Wiley Top Cited Article & ESI Highly Cited Paper)*
 
-Full publication list (90+ papers, BibTeX/EndNote export) and graduate/undergraduate openings: **[https://mengtaowu.com](https://mengtaowu.com)**
+Full bibliography (90+ publications with BibTeX/RIS export) and graduate/postdoctoral openings: **[https://mengtaowu.com](https://mengtaowu.com)**
