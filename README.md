@@ -12,7 +12,7 @@ Department of Civil Engineering and MOE Key Laboratory of Deep Earth Science and
 </div>
 
 <p align="center">
-  <img src="./earthquake-ssi-roadmap-banner.png" alt="From Finite-Fault Source & Alpine Topography to Sedimentary Basin, Urban Metro, Periodic Piles & Offshore Wind-Turbine SSI" width="100%" />
+  <img src="./earthquake-ssi-roadmap-banner.gif" alt="From Finite-Fault Source & Alpine Topography to Sedimentary Basin, Urban Metro, Periodic Piles & Offshore Wind-Turbine SSI" width="100%" />
 </p>
 
 ---
