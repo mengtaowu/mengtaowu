@@ -6,7 +6,8 @@
 Department of Civil Engineering and MOE Key Laboratory of Deep Earth Science and Engineering, Sichuan University, Chengdu 610065, China  
 四川大学土木工程系及深地科学与工程教育部重点实验室
 
-**[Academic Homepage (`mengtaowu.com`)](https://mengtaowu.com)** · **[Interactive Tools (`9-in-1`)](https://mengtaowu.com/resources.html)** · **[Google Scholar](https://scholar.google.com/citations?user=qBL9R0gAAAAJ&hl=en)** · **[ORCID (`0000-0002-1321-8629`)](https://orcid.org/0000-0002-1321-8629)** · **[Email (`mtwu@scu.edu.cn`)](mailto:mtwu@scu.edu.cn)**
+**[Academic Homepage (`mengtaowu.com`)](https://mengtaowu.com)** · **[Interactive Calculators (`9-in-1`)](https://mengtaowu.com/resources.html)** · **[Email (`mtwu@scu.edu.cn`)](mailto:mtwu@scu.edu.cn)**  
+**[Google Scholar](https://scholar.google.com/citations?user=qBL9R0gAAAAJ&hl=en)** · **[ORCID (`0000-0002-1321-8629`)](https://orcid.org/0000-0002-1321-8629)** · **[Scopus (`57196023038`)](https://www.scopus.com/authid/detail.uri?authorId=57196023038)**
 
 </div>
 
@@ -24,21 +25,21 @@ Our research integrates **physics-based elastodynamic wave propagation, complex 
   <tr>
     <td width="50%" valign="top">
       <img src="./theme1-finite-fault-wavefield.gif" alt="Theme I: Broadband Finite-Fault Wavefield Propagation" width="100%" />
-      <p align="center"><b>Theme I — Multiscale Wave Mechanics &amp; Ground Motion</b><br/><sub>3D finite-fault rupture, topographic/basin wave scattering &amp; physics-guided generative AI (FK–SEM/IBEM &amp; diffusion operators)</sub></p>
+      <p align="center"><sub><b>Theme I — Multiscale Wave Mechanics &amp; Ground Motion</b><br/>3D finite-fault rupture, topographic/basin wave scattering &amp; physics-guided generative AI (FK–SEM/IBEM &amp; diffusion operators)</sub></p>
     </td>
     <td width="50%" valign="top">
       <img src="./theme2-canyon-liquefaction.gif" alt="Theme II: Canyon Scattering and Pore-Pressure Liquefaction" width="100%" />
-      <p align="center"><b>Theme II — Complex Geo-Environments &amp; Seismic Hazards</b><br/><sub>Alpine canyon &amp; basin amplification, Biot fluid-saturated cyclic liquefaction (<i>r<sub>u</sub></i> &rarr; 1), and rubber–sand geotechnical isolation</sub></p>
+      <p align="center"><sub><b>Theme II — Complex Geo-Environments &amp; Seismic Hazards</b><br/>Alpine canyon &amp; basin amplification, Biot fluid-saturated cyclic liquefaction (<i>r<sub>u</sub></i> &rarr; 1), and rubber–sand geotechnical isolation</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="./theme3-seismic-isolation-ssi.gif" alt="Theme III: Seismic Isolation & Soil-Structure Interaction" width="100%" />
-      <p align="center"><b>Theme III-A — Resilient Structures &amp; Periodic Wave Barriers</b><br/><sub>Base-isolated superstructures, liquefiable underground metro networks, and periodic pile Bragg-bandgap metamaterials</sub></p>
+      <p align="center"><sub><b>Theme III-A — Resilient Structures &amp; Periodic Wave Barriers</b><br/>Base-isolated superstructures, liquefiable underground metro networks, and periodic pile Bragg-bandgap metamaterials</sub></p>
     </td>
     <td width="50%" valign="top">
       <img src="./seismic-spectra-ssi-demo.gif" alt="Theme III-B: Offshore Monopile Wind-Turbine SSI & Saturated Seabed Dynamics" width="100%" />
-      <p align="center"><b>Theme III-B — Offshore &amp; Mountain Wind-Turbine SSI</b><br/><sub>Seawater–saturated seabed–monopile dynamic SSI, 1P/3P rotor resonance &amp; saturated seabed pore-pressure buildup</sub></p>
+      <p align="center"><sub><b>Theme III-B — Offshore &amp; Mountain Wind-Turbine SSI</b><br/>Seawater–saturated seabed–monopile dynamic SSI, 1P/3P rotor resonance &amp; saturated seabed pore-pressure buildup</sub></p>
     </td>
   </tr>
 </table>
