@@ -37,8 +37,8 @@ Our research integrates **physics-based elastodynamic wave propagation, complex 
       <p align="center"><b>Theme III-A — Resilient Structures &amp; Periodic Wave Barriers</b><br/><sub>Base-isolated superstructures, liquefiable underground metro networks, and periodic pile Bragg-bandgap metamaterials</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./seismic-spectra-ssi-demo.gif" alt="Multi-Code Spectra, 1D SH Site Response & Offshore Wind Turbine SSI" width="100%" />
-      <p align="center"><b>Theme III-B — Offshore Wind-Turbine SSI &amp; Engineering Spectra</b><br/><sub>Seawater–saturated seabed–monopile turbine dynamic SSI, 1D viscoelastic site transfer &amp; multi-code design spectra</sub></p>
+      <img src="./seismic-spectra-ssi-demo.gif" alt="Theme III-B: Offshore Monopile Wind-Turbine SSI & Saturated Seabed Dynamics" width="100%" />
+      <p align="center"><b>Theme III-B — Offshore &amp; Mountain Wind-Turbine SSI</b><br/><sub>Seawater–saturated seabed–monopile dynamic SSI, 1P/3P rotor resonance &amp; saturated seabed pore-pressure buildup</sub></p>
     </td>
   </tr>
 </table>
